@@ -216,7 +216,7 @@ This application is intended as a decision-support tool and should not be treate
 
 ## 👨‍💻 Developer
 
-**Amith Kannan**
+**Amith**
 
 GitHub: [@Amiiitxx](https://github.com/Amiiitxx)
 
