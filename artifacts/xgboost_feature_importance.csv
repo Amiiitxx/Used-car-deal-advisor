@@ -1,0 +1,90 @@
+Feature,Importance
+cat__model_Fortuner,0.32732412
+cat__body_type_Hatchback,0.0765501
+num__engine_cc,0.068044186
+num__manufacturing_year,0.059407804
+cat__body_type_SUV,0.05727124
+cat__brand_Toyota,0.052009653
+cat__brand_Skoda,0.043868758
+cat__body_type_MUV,0.027300036
+cat__brand_Volkswagen,0.021936376
+cat__model_Rapid,0.0211834
+cat__model_Innova Crysta,0.01877685
+cat__model_Taigun,0.015040906
+cat__model_Slavia,0.013096027
+cat__model_Vento,0.012934414
+cat__brand_Renault,0.011919218
+cat__model_WR-V,0.011439381
+cat__brand_Kia,0.010332432
+num__kilometres_driven,0.009791547
+cat__model_Kushaq,0.00915541
+cat__model_XUV300,0.008751062
+cat__body_type_Sedan,0.008011261
+cat__model_Etios,0.006512915
+cat__model_Triber,0.0059791734
+cat__model_Creta,0.005719285
+cat__model_XUV500,0.005578217
+cat__brand_Maruti Suzuki,0.0051647276
+cat__model_Alto K10,0.0051204283
+cat__brand_Tata,0.0049795792
+cat__brand_Honda,0.0041071097
+cat__brand_Mahindra,0.0036532977
+cat__model_Punch,0.0036324225
+cat__model_City,0.0036028333
+cat__model_Carens,0.003242653
+cat__model_Scorpio,0.0031861356
+cat__model_Kwid,0.0028247973
+cat__model_Tiago,0.0024684344
+cat__model_Thar,0.0023570182
+cat__model_i20,0.002063615
+cat__model_Polo,0.0020568357
+cat__owner_category_First Owner,0.0019596815
+cat__model_Baleno,0.0019243455
+cat__owner_category_Fourth Owner,0.0018064639
+cat__model_Kiger,0.0018047773
+num__km_per_year,0.0016265367
+num__owner_count,0.001583776
+cat__transmission_Manual,0.0015830749
+cat__model_Nexon,0.0013938961
+cat__registration_city_Mumbai,0.0013507932
+cat__model_Grand i10 Nios,0.0013328207
+cat__model_Swift,0.001199474
+cat__fuel_type_CNG,0.0011907627
+cat__transmission_Automatic,0.001048691
+cat__fuel_type_Electric,0.0010420976
+cat__registration_city_Lucknow,0.0010100222
+cat__model_Seltos,0.0009934704
+cat__model_Wagon R,0.0009658579
+cat__owner_category_Third Owner,0.0009631022
+cat__registration_state_Uttar Pradesh,0.00087504915
+cat__registration_city_Kozhikode,0.00086934323
+cat__brand_Hyundai,0.00084396615
+cat__registration_state_Maharashtra,0.00081229233
+cat__model_Brezza,0.00076838717
+cat__fuel_type_Diesel,0.00075744384
+cat__registration_state_Kerala,0.00073791615
+cat__registration_city_Chennai,0.00070778263
+cat__registration_city_Bengaluru,0.0007011282
+cat__model_Sonet,0.0006794388
+cat__model_Dzire,0.00066618004
+cat__model_Venue,0.0006212471
+cat__registration_city_Delhi,0.00059901184
+cat__registration_state_Delhi,0.0005945195
+cat__model_Glanza,0.00058765867
+cat__registration_city_Jaipur,0.00057838374
+cat__registration_state_Telangana,0.00057490653
+cat__registration_state_Rajasthan,0.00056741014
+cat__registration_state_Karnataka,0.0005487142
+cat__model_Verna,0.00051633344
+cat__fuel_type_Petrol,0.00051343197
+cat__registration_city_Pune,0.00049629854
+cat__registration_city_Hyderabad,0.0004937302
+cat__registration_city_Kochi,0.00048360098
+cat__registration_city_Thiruvananthapuram,0.0004726978
+cat__registration_city_Ahmedabad,0.00045395416
+cat__model_Amaze,0.00043517502
+cat__model_Jazz,0.00042007316
+cat__registration_state_Tamil Nadu,0.00041503605
+cat__registration_state_Gujarat,0.00041393915
+cat__owner_category_Second Owner,0.0003426459
+cat__model_Altroz,0.00027903556

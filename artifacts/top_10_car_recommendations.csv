@@ -1,0 +1,11 @@
+Rank,brand,model,manufacturing_year,kilometres_driven,fuel_type,transmission,owner_count,listed_price_inr,registration_city
+1,Tata,Tiago,2013,210941.0,Petrol,Manual,1,90000,Ahmedabad
+2,Renault,Kwid,2013,240000.0,Petrol,Manual,1,90000,Jaipur
+3,Volkswagen,Polo,2013,207959.0,Electric,Manual,4,90000,Lucknow
+4,Maruti Suzuki,Swift,2012,188084.0,Petrol,Manual,2,90000,Lucknow
+5,Renault,Kwid,2013,118571.0,Diesel,Manual,2,90000,Bengaluru
+6,Volkswagen,Polo,2012,167717.0,Petrol,Manual,1,90000,Delhi
+7,Maruti Suzuki,Wagon R,2013,197475.0,Petrol,Manual,1,90000,Kochi
+8,Honda,Jazz,2012,184046.0,Electric,Manual,4,90000,Lucknow
+9,Maruti Suzuki,Alto K10,2014,203677.0,Petrol,Automatic,1,90000,Mumbai
+10,Maruti Suzuki,Alto K10,2014,146020.0,Petrol,Manual,1,90000,Jaipur

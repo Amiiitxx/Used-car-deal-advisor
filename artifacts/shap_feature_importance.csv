@@ -1,0 +1,90 @@
+Feature,Mean_Absolute_SHAP
+cat__model_Fortuner,272295.25
+num__manufacturing_year,266385.66
+num__kilometres_driven,89925.63
+cat__body_type_Hatchback,50493.453
+cat__model_Taigun,42463.13
+cat__model_Slavia,30998.203
+cat__model_Kushaq,25825.295
+num__engine_cc,23113.61
+cat__model_Creta,21529.805
+cat__brand_Renault,21162.324
+cat__fuel_type_CNG,20437.51
+cat__model_WR-V,17798.598
+cat__model_City,17486.873
+cat__model_XUV300,15560.416
+cat__model_Thar,14491.738
+cat__fuel_type_Electric,14486.635
+cat__model_Scorpio,14440.077
+cat__registration_city_Mumbai,14207.741
+cat__brand_Toyota,13980.82
+cat__model_Etios,13093.897
+num__km_per_year,12903.481
+cat__registration_city_Bengaluru,11888.088
+cat__model_Rapid,11438.754
+cat__transmission_Automatic,10203.737
+cat__body_type_SUV,10174.423
+cat__brand_Skoda,9903.733
+cat__model_Innova Crysta,9685.912
+cat__model_Punch,9561.901
+cat__registration_city_Lucknow,9331.987
+cat__model_Grand i10 Nios,8597.855
+cat__brand_Volkswagen,8347.322
+cat__model_Baleno,7956.689
+num__owner_count,7797.612
+cat__model_Carens,7781.924
+cat__registration_city_Kochi,7653.178
+cat__model_Tiago,7311.1846
+cat__model_Nexon,6714.3643
+cat__registration_city_Kozhikode,6477.2715
+cat__registration_state_Maharashtra,6319.121
+cat__registration_city_Jaipur,6168.52
+cat__model_Kwid,5932.689
+cat__brand_Kia,5922.4814
+cat__model_Wagon R,5361.9043
+cat__model_i20,4866.6616
+cat__model_Vento,4762.708
+cat__registration_city_Hyderabad,4558.9395
+cat__fuel_type_Diesel,4549.9507
+cat__model_XUV500,3922.5315
+cat__model_Seltos,3848.1494
+cat__registration_city_Delhi,3845.916
+cat__model_Swift,3770.5906
+cat__registration_state_Uttar Pradesh,3701.9075
+cat__registration_state_Kerala,3484.897
+cat__brand_Maruti Suzuki,3328.8057
+cat__model_Glanza,3186.892
+cat__body_type_MUV,3164.1218
+cat__registration_city_Pune,2905.3662
+cat__owner_category_Fourth Owner,2804.1365
+cat__model_Alto K10,2714.761
+cat__model_Brezza,2639.2878
+cat__registration_city_Thiruvananthapuram,2373.9812
+cat__registration_city_Ahmedabad,2331.6833
+cat__registration_city_Chennai,2175.1248
+cat__registration_state_Karnataka,2125.6274
+cat__model_Sonet,2050.1282
+cat__owner_category_First Owner,1877.0911
+cat__brand_Mahindra,1781.1229
+cat__model_Venue,1762.3478
+cat__owner_category_Third Owner,1739.8665
+cat__registration_state_Rajasthan,1626.366
+cat__registration_state_Delhi,1538.0754
+cat__brand_Hyundai,1525.5004
+cat__model_Verna,1451.6798
+cat__body_type_Sedan,1449.0892
+cat__fuel_type_Petrol,1445.1405
+cat__brand_Honda,1201.4122
+cat__owner_category_Second Owner,1082.8013
+cat__model_Jazz,1043.1353
+cat__registration_state_Telangana,996.10175
+cat__registration_state_Gujarat,783.0284
+cat__model_Altroz,616.69025
+cat__registration_state_Tamil Nadu,553.9534
+cat__brand_Tata,427.37973
+cat__model_Polo,359.19104
+cat__transmission_Manual,291.31613
+cat__model_Amaze,236.14224
+cat__model_Triber,233.29507
+cat__model_Kiger,192.74394
+cat__model_Dzire,96.7069
