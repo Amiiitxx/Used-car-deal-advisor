@@ -894,6 +894,10 @@ elif page == "Manual Price Prediction":
                 {"Vehicle Specification": "Owner Category", "Value": car_data["owner_category"]},
             ]
 
+            # Convert mixed values to strings to prevent PyArrow type errors.
+            for detail in vehicle_details:
+                detail["Value"] = str(detail["Value"])
+
             st.table(vehicle_details)
 
 
