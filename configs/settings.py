@@ -14,7 +14,7 @@ XGBOOST_MODEL_PATH: Path = MODELS_DIR / "xgboost_model.pkl"
 ARTIFACTS_DIR: Path = PROJECT_ROOT / "artifacts"
 
 # Default Gemini model
-DEFAULT_GEMINI_MODEL: str = "gemini-2.5-flash"
+DEFAULT_GEMINI_MODEL: str = "gemini-3.5-flash-lite"
 
 # Exact feature order expected by the trained XGBoost pipeline
 MODEL_FEATURES: tuple[str, ...] = (
